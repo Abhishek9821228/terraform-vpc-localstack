@@ -8,3 +8,4 @@ volume/
 crash.log
 crash.*.log
 __pycache__/
+lambda/function.zip
