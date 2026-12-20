@@ -1,0 +1,42 @@
+
+# General project configuration
+
+bucket_name  = "terraform-vpc-lab-20261212"
+environment  = "Local"
+project_name = "Terraform VPC"
+
+# VPC configuration
+
+vpc_cidr = "10.0.0.0/16"
+
+# Subnet configuration
+
+subnets = {
+  public-a = {
+    cidr_block              = "10.0.1.0/24"
+    availability_zone       = "us-east-1a"
+    tier                    = "public"
+    map_public_ip_on_launch = true
+  }
+
+  public-b = {
+    cidr_block              = "10.0.2.0/24"
+    availability_zone       = "us-east-1b"
+    tier                    = "public"
+    map_public_ip_on_launch = true
+  }
+
+  private-a = {
+    cidr_block              = "10.0.11.0/24"
+    availability_zone       = "us-east-1a"
+    tier                    = "private"
+    map_public_ip_on_launch = false
+  }
+
+  private-b = {
+    cidr_block              = "10.0.12.0/24"
+    availability_zone       = "us-east-1b"
+    tier                    = "private"
+    map_public_ip_on_launch = false
+  }
+}
